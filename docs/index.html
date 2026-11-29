@@ -143,7 +143,7 @@ cc.onchange=opts;rg.onchange=make;ca.onchange=make;
 document.getElementById("copy").onclick=function(){code.select();var done=function(){msg.textContent="Copied. Paste it into your page."};
 if(navigator.clipboard)navigator.clipboard.writeText(code.value).then(done,function(){document.execCommand("copy");done()});else{document.execCommand("copy");done()}};
 document.getElementById("show").onclick=function(){var x=current();pv.innerHTML="";var d=document.createElement("div");d.className="squarecosts-embed";d.setAttribute("data-calc",x.slug);
-d.appendChild(document.createTextNode(x.label+" | Cost data by "));var a=document.createElement("a");a.href=x.url;a.textContent="SquareCosts";d.appendChild(a);pv.appendChild(d);loadScript()};
+d.appendChild(document.createTextNode(x.label+" | Cost data by "));var a=document.createElement("a");a.href=x.url;a.textContent="SquareCosts";d.appendChild(a);pv.appendChild(d);pv.scrollIntoView({block:"start"});loadScript()};
 opts();loadScript();
 </script>
 </body>
