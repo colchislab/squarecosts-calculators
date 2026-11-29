@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Construction Cost Calculators for Your Website | SquareCosts</title>
+<meta name="description" content="Free embeddable construction and renovation cost calculators for US states, Canadian provinces and Australian states. Live local labor and material prices, copy-paste code, nothing to maintain.">
+<link rel="canonical" href="https://colchislab.github.io/squarecosts-calculators/">
+<meta property="og:title" content="Free construction cost calculators for your website">
+<meta property="og:description" content="23 calculators × 72 regions. Copy one line of code, prices update by themselves.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1F262C;--ink2:#2E3A44;--muted:#55606A;--bg:#F4F2EE;--card:#fff;--line:#DCD8CF;--brand:#93661C;--brand-d:#7A5416;--brand-xl:#F3E7D0;--slate:#2E3A44;--code:#1E272E;--codetx:#E9E4D8;--r:18px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#ECEEF0;--ink2:#D7DBDE;--muted:#9AA3AB;--bg:#161C21;--card:#1F272E;--line:#33404A;--brand:#C99A4C;--brand-d:#B98A3E;--brand-xl:#3A3020;--slate:#0F1418;--code:#0F1418}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Overpass,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--brand-d)}@media (prefers-color-scheme:dark){a{color:var(--brand)}}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.logo{font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none;letter-spacing:-.01em}.logo b{color:var(--brand)}
+.top nav a{margin-left:18px;color:var(--ink2);text-decoration:none;font-weight:600;font-size:.95rem}
+.hero{padding:40px 0 28px}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.08;margin:0 0 14px;letter-spacing:-.02em;max-width:16ch}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:60ch;margin:0 0 22px}
+.stats{display:flex;flex-wrap:wrap;gap:10px 28px;color:var(--ink2);font-weight:600}.stats span b{color:var(--brand);font-size:1.4rem;margin-right:6px}
+section{padding:28px 0}
+h2{font-size:1.6rem;margin:0 0 6px;letter-spacing:-.01em}.sub{color:var(--muted);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.gen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:16px}
+label{display:block;font-weight:600;font-size:.9rem;margin-bottom:6px;color:var(--ink2)}
+select{width:100%;height:46px;border:1px solid var(--line);border-radius:12px;padding:0 12px;font:inherit;background:var(--card);color:var(--ink)}
+textarea{width:100%;min-height:118px;border:0;border-radius:12px;padding:14px;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--code);color:var(--codetx);resize:vertical}
+.btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:12px}
+button{height:46px;padding:0 22px;border:0;border-radius:999px;background:var(--brand);color:#fff;font:600 1rem Overpass,system-ui,sans-serif;cursor:pointer}button:hover{background:var(--brand-d)}
+button.ghost{background:transparent;color:var(--ink2);border:1px solid var(--line)}
+.ok{color:var(--brand-d);font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}.steps b{display:block;color:var(--brand);font-size:1.6rem;line-height:1}
+#preview{margin-top:18px;min-height:40px}
+.calcs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.calcs li{padding:10px 0;border-bottom:1px solid var(--line)}.calcs a{font-weight:600;display:block}.calcs span{color:var(--muted);font-size:.92rem}
+.regs h3{margin:18px 0 6px;font-size:1.05rem}.regs p{margin:0;line-height:2}.regs a{margin-right:12px;white-space:nowrap}
+.rules li{margin-bottom:8px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;background:var(--brand-xl);padding:1px 5px;border-radius:5px}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:600;cursor:pointer}
+footer{padding:36px 0 50px;color:var(--muted);font-size:.92rem;border-top:1px solid var(--line);margin-top:30px}
+@media (max-width:760px){.gen,.steps,.calcs{grid-template-columns:1fr}.top nav{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="logo" href="https://squarecosts.com/">Square<b>Costs</b></a>
+<nav><a href="#get-code">Get the code</a><a href="#calculators">Calculators</a><a href="https://github.com/colchislab/squarecosts-calculators">GitHub</a></nav></header>
+
+<div class="hero">
+<h1>Free cost calculators for your website</h1>
+<p>Give your visitors a real construction and renovation cost estimate for their state or province. Paste one block of code into any page. Local labor and material prices come live from SquareCosts and update every month, so there is nothing to maintain.</p>
+<div class="stats"><span><b>23</b>calculators</span><span><b>72</b>states &amp; provinces</span><span><b>3</b>countries: US, Canada, Australia</span><span><b>$0</b>no sign-up</span></div>
+</div>
+
+<section id="get-code">
+<h2>Get your embed code</h2>
+<p class="sub">Choose a calculator and a location, copy the code, and paste it where you want the calculator to appear.</p>
+<div class="card">
+<div class="gen">
+<div><label for="cc">Country</label><select id="cc"><option value="us">United States</option><option value="ca">Canada</option><option value="au">Australia</option></select></div>
+<div><label for="rg">State / province</label><select id="rg"></select></div>
+<div><label for="ca">Calculator</label><select id="ca"></select></div>
+</div>
+<label for="code">Embed code</label>
+<textarea id="code" readonly spellcheck="false"></textarea>
+<div class="btns"><button type="button" id="copy">Copy code</button><button type="button" class="ghost" id="show">Show live preview</button><span id="msg" class="ok" role="status"></span></div>
+<div id="preview"></div>
+</div>
+</section>
+
+<section>
+<h2>How it works</h2>
+<div class="steps">
+<div><b>1</b><p>Copy the code for the calculator and location your readers care about.</p></div>
+<div><b>2</b><p>Paste it into your page. In WordPress, add a <em>Custom HTML</em> block. It works in Webflow, Wix, Squarespace and plain HTML too.</p></div>
+<div><b>3</b><p>The calculator appears in place and resizes itself. Visitors get an itemized estimate and a free PDF, without leaving your page.</p></div>
+</div>
+</section>
+
+<section>
+<h2>One simple rule</h2>
+<ul class="rules">
+<li>Keep the line <em>“Cost data by SquareCosts”</em> with its link visible next to the calculator. Do not hide it.</li>
+<li>Your site, your choice: you may add <code>rel="nofollow"</code> to the link if your site's policy requires it.</li>
+<li>The calculator runs in a sandboxed frame from squarecosts.com. It sets no cookies on your site and needs no API key.</li>
+</ul>
+</section>
+
+<section>
+<h2>Live example</h2>
+<p class="sub">This is the national U.S. kitchen remodel calculator, embedded with the exact code above.</p>
+<div class="squarecosts-embed" data-calc="kitchen-remodel-cost-calculator">
+  Kitchen Remodel Cost Calculator | Cost data by <a href="https://squarecosts.com/kitchen-remodel-cost-calculator/">SquareCosts</a>
+</div>
+</section>
+
+<section id="calculators">
+<h2>All 23 calculators</h2>
+<p class="sub">Each one is available for every U.S. state, Canadian province and Australian state.</p>
+<ul class="calcs"><li><a href="https://squarecosts.com/new-home-construction-cost-calculator/">New Home Construction cost calculator</a><span>Full build cost: foundation, framing, roof, MEP and finishes.</span></li><li><a href="https://squarecosts.com/home-addition-cost-calculator/">Home Addition cost calculator</a><span>Bedroom, family room or bathroom addition with tie-in to the house.</span></li><li><a href="https://squarecosts.com/garage-construction-cost-calculator/">Garage Construction cost calculator</a><span>Detached or attached garage: slab, framing, roof, doors, electrical.</span></li><li><a href="https://squarecosts.com/interior-renovation-cost-calculator/">Whole-Home Renovation cost calculator</a><span>Full gut renovation of a house or apartment — kitchen, bathrooms, wiring, plumbing, walls and floors.</span></li><li><a href="https://squarecosts.com/bathroom-remodel-cost-calculator/">Bathroom Remodel cost calculator</a><span>Demolition, waterproofing, tile, fixtures, vanity and lighting.</span></li><li><a href="https://squarecosts.com/kitchen-remodel-cost-calculator/">Kitchen Remodel cost calculator</a><span>Cabinets, countertops, backsplash, appliances, flooring and lighting.</span></li><li><a href="https://squarecosts.com/basement-finishing-cost-calculator/">Basement Finishing cost calculator</a><span>Framing, insulation, drywall, flooring, egress windows and a bathroom.</span></li><li><a href="https://squarecosts.com/roof-replacement-cost-calculator/">Roof Replacement cost calculator</a><span>Tear-off, decking repair, underlayment, shingles / metal / tile.</span></li><li><a href="https://squarecosts.com/siding-replacement-cost-calculator/">Siding Replacement cost calculator</a><span>Vinyl, fiber cement, wood or stucco siding including trim and wrap.</span></li><li><a href="https://squarecosts.com/window-replacement-cost-calculator/">Window Replacement cost calculator</a><span>Vinyl, fiberglass, wood or aluminum windows and patio doors.</span></li><li><a href="https://squarecosts.com/exterior-painting-cost-calculator/">Exterior Painting cost calculator</a><span>Pressure washing, scraping, priming and two coats on siding and trim.</span></li><li><a href="https://squarecosts.com/swimming-pool-cost-calculator/">Swimming Pool cost calculator</a><span>Concrete, vinyl or fiberglass in-ground pool with equipment and deck.</span></li><li><a href="https://squarecosts.com/wood-vinyl-fence-cost-calculator/">Wood & Vinyl Fence cost calculator</a><span>Privacy or picket fence: posts, concrete, rails, pickets and gates.</span></li><li><a href="https://squarecosts.com/metal-fence-cost-calculator/">Iron & Metal Fence cost calculator</a><span>Wrought iron, steel, aluminum or chain link with gates and openers.</span></li><li><a href="https://squarecosts.com/block-wall-fence-cost-calculator/">Block Wall Fence cost calculator</a><span>Concrete block (CMU) wall with footing, rebar, grout, cap and stucco.</span></li><li><a href="https://squarecosts.com/concrete-driveway-slab-cost-calculator/">Concrete Driveway & Slab cost calculator</a><span>Driveway, patio or slab: base, reinforcement, ready-mix and finish.</span></li><li><a href="https://squarecosts.com/paver-patio-cost-calculator/">Paver Patio cost calculator</a><span>Excavation, gravel base, sand, pavers, edging and polymeric sand.</span></li><li><a href="https://squarecosts.com/deck-building-cost-calculator/">Deck Building cost calculator</a><span>Footings, framing, decking, railings and stairs in wood or composite.</span></li><li><a href="https://squarecosts.com/flooring-installation-cost-calculator/">Flooring Installation cost calculator</a><span>Laminate, vinyl plank, hardwood, carpet or tile including removal.</span></li><li><a href="https://squarecosts.com/interior-painting-cost-calculator/">Interior Painting cost calculator</a><span>Walls, ceilings, trim and doors: prep, primer and paint.</span></li><li><a href="https://squarecosts.com/drywall-installation-cost-calculator/">Drywall Installation cost calculator</a><span>Hang, tape, finish and prime drywall for walls and ceilings.</span></li><li><a href="https://squarecosts.com/hvac-replacement-cost-calculator/">HVAC Replacement cost calculator</a><span>Furnace + AC, heat pump or ductless mini-split with ductwork.</span></li><li><a href="https://squarecosts.com/electrical-rewiring-cost-calculator/">Electrical Rewiring & Panel cost calculator</a><span>Panel upgrade, full or partial rewire, outlets, lighting, EV charger.</span></li></ul>
+</section>
+
+<section>
+<h2>Browse by location</h2>
+<div class="regs"><h3>United States</h3><p><a href="https://squarecosts.com/alabama/">Alabama</a> <a href="https://squarecosts.com/alaska/">Alaska</a> <a href="https://squarecosts.com/arizona/">Arizona</a> <a href="https://squarecosts.com/arkansas/">Arkansas</a> <a href="https://squarecosts.com/california/">California</a> <a href="https://squarecosts.com/colorado/">Colorado</a> <a href="https://squarecosts.com/connecticut/">Connecticut</a> <a href="https://squarecosts.com/delaware/">Delaware</a> <a href="https://squarecosts.com/district-of-columbia/">District of Columbia</a> <a href="https://squarecosts.com/florida/">Florida</a> <a href="https://squarecosts.com/georgia/">Georgia</a> <a href="https://squarecosts.com/hawaii/">Hawaii</a> <a href="https://squarecosts.com/idaho/">Idaho</a> <a href="https://squarecosts.com/illinois/">Illinois</a> <a href="https://squarecosts.com/indiana/">Indiana</a> <a href="https://squarecosts.com/iowa/">Iowa</a> <a href="https://squarecosts.com/kansas/">Kansas</a> <a href="https://squarecosts.com/kentucky/">Kentucky</a> <a href="https://squarecosts.com/louisiana/">Louisiana</a> <a href="https://squarecosts.com/maine/">Maine</a> <a href="https://squarecosts.com/maryland/">Maryland</a> <a href="https://squarecosts.com/massachusetts/">Massachusetts</a> <a href="https://squarecosts.com/michigan/">Michigan</a> <a href="https://squarecosts.com/minnesota/">Minnesota</a> <a href="https://squarecosts.com/mississippi/">Mississippi</a> <a href="https://squarecosts.com/missouri/">Missouri</a> <a href="https://squarecosts.com/montana/">Montana</a> <a href="https://squarecosts.com/nebraska/">Nebraska</a> <a href="https://squarecosts.com/nevada/">Nevada</a> <a href="https://squarecosts.com/new-hampshire/">New Hampshire</a> <a href="https://squarecosts.com/new-jersey/">New Jersey</a> <a href="https://squarecosts.com/new-mexico/">New Mexico</a> <a href="https://squarecosts.com/new-york/">New York</a> <a href="https://squarecosts.com/north-carolina/">North Carolina</a> <a href="https://squarecosts.com/north-dakota/">North Dakota</a> <a href="https://squarecosts.com/ohio/">Ohio</a> <a href="https://squarecosts.com/oklahoma/">Oklahoma</a> <a href="https://squarecosts.com/oregon/">Oregon</a> <a href="https://squarecosts.com/pennsylvania/">Pennsylvania</a> <a href="https://squarecosts.com/rhode-island/">Rhode Island</a> <a href="https://squarecosts.com/south-carolina/">South Carolina</a> <a href="https://squarecosts.com/south-dakota/">South Dakota</a> <a href="https://squarecosts.com/tennessee/">Tennessee</a> <a href="https://squarecosts.com/texas/">Texas</a> <a href="https://squarecosts.com/utah/">Utah</a> <a href="https://squarecosts.com/vermont/">Vermont</a> <a href="https://squarecosts.com/virginia/">Virginia</a> <a href="https://squarecosts.com/washington/">Washington</a> <a href="https://squarecosts.com/west-virginia/">West Virginia</a> <a href="https://squarecosts.com/wisconsin/">Wisconsin</a> <a href="https://squarecosts.com/wyoming/">Wyoming</a></p></div><div class="regs"><h3>Canada</h3><p><a href="https://squarecosts.com/alberta/">Alberta</a> <a href="https://squarecosts.com/british-columbia/">British Columbia</a> <a href="https://squarecosts.com/manitoba/">Manitoba</a> <a href="https://squarecosts.com/new-brunswick/">New Brunswick</a> <a href="https://squarecosts.com/newfoundland-and-labrador/">Newfoundland and Labrador</a> <a href="https://squarecosts.com/nova-scotia/">Nova Scotia</a> <a href="https://squarecosts.com/ontario/">Ontario</a> <a href="https://squarecosts.com/prince-edward-island/">Prince Edward Island</a> <a href="https://squarecosts.com/quebec/">Quebec</a> <a href="https://squarecosts.com/saskatchewan/">Saskatchewan</a> <a href="https://squarecosts.com/yukon/">Yukon</a> <a href="https://squarecosts.com/northwest-territories/">Northwest Territories</a> <a href="https://squarecosts.com/nunavut/">Nunavut</a></p></div><div class="regs"><h3>Australia</h3><p><a href="https://squarecosts.com/new-south-wales/">New South Wales</a> <a href="https://squarecosts.com/victoria/">Victoria</a> <a href="https://squarecosts.com/queensland/">Queensland</a> <a href="https://squarecosts.com/south-australia/">South Australia</a> <a href="https://squarecosts.com/western-australia/">Western Australia</a> <a href="https://squarecosts.com/tasmania/">Tasmania</a> <a href="https://squarecosts.com/northern-territory/">Northern Territory</a> <a href="https://squarecosts.com/australian-capital-territory/">Australian Capital Territory</a></p></div>
+</section>
+
+<section>
+<h2>Questions</h2>
+<details><summary>Is it really free?</summary><p>Yes. No account, no API key, no limits for normal websites. We ask only that the credit link stays visible.</p></details>
+<details><summary>Where do the prices come from?</summary><p>Labor rates from government wage data (BLS in the US, Statistics Canada, ABS in Australia), material prices from retail and producer price indexes, adjusted per state. The full method is on the <a href="https://squarecosts.com/data-sources/">SquareCosts data sources page</a>.</p></details>
+<details><summary>Will it slow my page down?</summary><p>The script is a few kilobytes, loads asynchronously, and the calculator frame loads lazily when it scrolls into view.</p></details>
+<details><summary>Can I change the look?</summary><p>The calculator uses a neutral design that fits most sites. The text line around the link can be edited, as long as the link to SquareCosts stays visible.</p></details>
+<details><summary>Can I get the data instead of the widget?</summary><p>The regional price factors are in the <a href="https://github.com/colchislab/squarecosts-calculators/tree/main/data">open data folder</a> (CC BY 4.0, credit SquareCosts).</p></details>
+</section>
+
+<footer>
+Calculators and cost data by <a href="https://squarecosts.com/">SquareCosts</a>, an independent research project built by Colchis Lab in Tbilisi, Georgia. Estimates are for planning only and are not contractor quotes. Code on this page: MIT license, <a href="https://github.com/colchislab/squarecosts-calculators">source on GitHub</a>.
+</footer>
+</div>
+<script>
+var G={"calcs":[{"k":"new-home-construction","n":"New Home Construction","g":"build","s":"Full build cost: foundation, framing, roof, MEP and finishes."},{"k":"home-addition","n":"Home Addition","g":"build","s":"Bedroom, family room or bathroom addition with tie-in to the house."},{"k":"garage-construction","n":"Garage Construction","g":"build","s":"Detached or attached garage: slab, framing, roof, doors, electrical."},{"k":"interior-renovation","n":"Whole-Home Renovation","g":"remodel","s":"Full gut renovation of a house or apartment — kitchen, bathrooms, wiring, plumbing, walls and floors."},{"k":"bathroom-remodel","n":"Bathroom Remodel","g":"remodel","s":"Demolition, waterproofing, tile, fixtures, vanity and lighting."},{"k":"kitchen-remodel","n":"Kitchen Remodel","g":"remodel","s":"Cabinets, countertops, backsplash, appliances, flooring and lighting."},{"k":"basement-finishing","n":"Basement Finishing","g":"remodel","s":"Framing, insulation, drywall, flooring, egress windows and a bathroom."},{"k":"roof-replacement","n":"Roof Replacement","g":"exterior","s":"Tear-off, decking repair, underlayment, shingles / metal / tile."},{"k":"siding-replacement","n":"Siding Replacement","g":"exterior","s":"Vinyl, fiber cement, wood or stucco siding including trim and wrap."},{"k":"window-replacement","n":"Window Replacement","g":"exterior","s":"Vinyl, fiberglass, wood or aluminum windows and patio doors."},{"k":"exterior-painting","n":"Exterior Painting","g":"exterior","s":"Pressure washing, scraping, priming and two coats on siding and trim."},{"k":"swimming-pool","n":"Swimming Pool","g":"outdoor","s":"Concrete, vinyl or fiberglass in-ground pool with equipment and deck."},{"k":"wood-vinyl-fence","n":"Wood & Vinyl Fence","g":"outdoor","s":"Privacy or picket fence: posts, concrete, rails, pickets and gates."},{"k":"metal-fence","n":"Iron & Metal Fence","g":"outdoor","s":"Wrought iron, steel, aluminum or chain link with gates and openers."},{"k":"block-wall-fence","n":"Block Wall Fence","g":"outdoor","s":"Concrete block (CMU) wall with footing, rebar, grout, cap and stucco."},{"k":"concrete-driveway-slab","n":"Concrete Driveway & Slab","g":"outdoor","s":"Driveway, patio or slab: base, reinforcement, ready-mix and finish."},{"k":"paver-patio","n":"Paver Patio","g":"outdoor","s":"Excavation, gravel base, sand, pavers, edging and polymeric sand."},{"k":"deck-building","n":"Deck Building","g":"outdoor","s":"Footings, framing, decking, railings and stairs in wood or composite."},{"k":"flooring-installation","n":"Flooring Installation","g":"systems","s":"Laminate, vinyl plank, hardwood, carpet or tile including removal."},{"k":"interior-painting","n":"Interior Painting","g":"systems","s":"Walls, ceilings, trim and doors: prep, primer and paint."},{"k":"drywall-installation","n":"Drywall Installation","g":"systems","s":"Hang, tape, finish and prime drywall for walls and ceilings."},{"k":"hvac-replacement","n":"HVAC Replacement","g":"systems","s":"Furnace + AC, heat pump or ductless mini-split with ductwork."},{"k":"electrical-rewiring","n":"Electrical Rewiring & Panel","g":"systems","s":"Panel upgrade, full or partial rewire, outlets, lighting, EV charger."}],"regions":{"us":[["alabama","Alabama"],["alaska","Alaska"],["arizona","Arizona"],["arkansas","Arkansas"],["california","California"],["colorado","Colorado"],["connecticut","Connecticut"],["delaware","Delaware"],["district-of-columbia","District of Columbia"],["florida","Florida"],["georgia","Georgia"],["hawaii","Hawaii"],["idaho","Idaho"],["illinois","Illinois"],["indiana","Indiana"],["iowa","Iowa"],["kansas","Kansas"],["kentucky","Kentucky"],["louisiana","Louisiana"],["maine","Maine"],["maryland","Maryland"],["massachusetts","Massachusetts"],["michigan","Michigan"],["minnesota","Minnesota"],["mississippi","Mississippi"],["missouri","Missouri"],["montana","Montana"],["nebraska","Nebraska"],["nevada","Nevada"],["new-hampshire","New Hampshire"],["new-jersey","New Jersey"],["new-mexico","New Mexico"],["new-york","New York"],["north-carolina","North Carolina"],["north-dakota","North Dakota"],["ohio","Ohio"],["oklahoma","Oklahoma"],["oregon","Oregon"],["pennsylvania","Pennsylvania"],["rhode-island","Rhode Island"],["south-carolina","South Carolina"],["south-dakota","South Dakota"],["tennessee","Tennessee"],["texas","Texas"],["utah","Utah"],["vermont","Vermont"],["virginia","Virginia"],["washington","Washington"],["west-virginia","West Virginia"],["wisconsin","Wisconsin"],["wyoming","Wyoming"]],"ca":[["alberta","Alberta"],["british-columbia","British Columbia"],["manitoba","Manitoba"],["new-brunswick","New Brunswick"],["newfoundland-and-labrador","Newfoundland and Labrador"],["nova-scotia","Nova Scotia"],["ontario","Ontario"],["prince-edward-island","Prince Edward Island"],["quebec","Quebec"],["saskatchewan","Saskatchewan"],["yukon","Yukon"],["northwest-territories","Northwest Territories"],["nunavut","Nunavut"]],"au":[["new-south-wales","New South Wales"],["victoria","Victoria"],["queensland","Queensland"],["south-australia","South Australia"],["western-australia","Western Australia"],["tasmania","Tasmania"],["northern-territory","Northern Territory"],["australian-capital-territory","Australian Capital Territory"]]}};
+var H="https://squarecosts.com";
+var cc=document.getElementById("cc"),rg=document.getElementById("rg"),ca=document.getElementById("ca"),code=document.getElementById("code"),msg=document.getElementById("msg"),pv=document.getElementById("preview");
+function alias(k,c){return c==="us"?k:k.replace(/-remodel$/,"-renovation")}
+function opts(){var c=cc.value,keepR=rg.value,keepC=ca.value;rg.innerHTML="";if(c==="us")rg.add(new Option("National average (U.S.)",""));
+G.regions[c].forEach(function(r){rg.add(new Option(r[1],r[0]))});if(keepR&&G.regions[c].some(function(r){return r[0]===keepR}))rg.value=keepR;
+ca.innerHTML="";G.calcs.forEach(function(x){if(c==="au"&&x.k==="basement-finishing")return;ca.add(new Option(x.n,x.k))});if(keepC&&[].some.call(ca.options,function(o){return o.value===keepC}))ca.value=keepC;make()}
+function current(){var c=cc.value,r=rg.value,k=ca.value,n=ca.options[ca.selectedIndex].text,slug,label;
+if(!r){slug=k+"-cost-calculator";label=n+" Cost Calculator"}else{slug=alias(k,c)+"-cost-"+r;label=(c==="us"?n:n.replace(/\bRemodel\b/,"Renovation"))+" Cost Calculator for "+rg.options[rg.selectedIndex].text}
+return{slug:slug,label:label,url:H+"/"+slug+"/"}}
+function make(){var x=current();code.value='<div class="squarecosts-embed" data-calc="'+x.slug+'">\n  '+x.label+' | Cost data by <a href="'+x.url+'">SquareCosts</a>\n</div>\n<script src="'+H+'/embed.js" async><\/script>';msg.textContent="";pv.innerHTML=""}
+function loadScript(){var s=document.createElement("script");s.src=H+"/embed.js";s.async=true;document.body.appendChild(s)}
+cc.onchange=opts;rg.onchange=make;ca.onchange=make;
+document.getElementById("copy").onclick=function(){code.select();var done=function(){msg.textContent="Copied. Paste it into your page."};
+if(navigator.clipboard)navigator.clipboard.writeText(code.value).then(done,function(){document.execCommand("copy");done()});else{document.execCommand("copy");done()}};
+document.getElementById("show").onclick=function(){var x=current();pv.innerHTML="";var d=document.createElement("div");d.className="squarecosts-embed";d.setAttribute("data-calc",x.slug);
+d.appendChild(document.createTextNode(x.label+" | Cost data by "));var a=document.createElement("a");a.href=x.url;a.textContent="SquareCosts";d.appendChild(a);pv.appendChild(d);loadScript()};
+opts();loadScript();
+</script>
+</body>
+</html>
