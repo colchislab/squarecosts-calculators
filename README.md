@@ -4,6 +4,10 @@ Free, embeddable construction and renovation cost calculators with **live local 
 
 **[Open the embed code generator and live demo →](https://colchislab.github.io/squarecosts-calculators/)**
 
+[![40-second demo: paste the code and the calculator appears in your article](docs/media/squarecosts-embed-demo.gif)](https://colchislab.github.io/squarecosts-calculators/#video)
+
+*40-second walkthrough with sound: [watch the video](https://colchislab.github.io/squarecosts-calculators/#video) · [MP4](docs/media/squarecosts-embed-video.mp4)*
+
 - 23 calculators: new home, additions, kitchens, bathrooms, roofing, siding, decks, fences, HVAC and more
 - 72 regions in 3 countries, plus U.S. national averages
 - Prices update monthly from government wage data and price indexes; nothing to maintain on your side
