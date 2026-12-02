@@ -48,8 +48,6 @@ Full lists: [United States](embeds/united-states.md) · [Canada](embeds/canada.m
 
 The line **“Cost data by SquareCosts”** with its link must stay visible next to the calculator. The script checks this; if the link is removed or hidden, the calculator does not load. You can edit the text around the link.
 
-**Nofollow is fine.** Our default code is a normal link, but if your site's policy is to mark outbound links `rel="nofollow"`, `ugc` or `sponsored`, go ahead. The calculator keeps working.
-
 ## Calculators
 
 | Calculator | National (U.S.) page | What it covers |
