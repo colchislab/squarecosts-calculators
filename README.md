@@ -1,6 +1,6 @@
 # SquareCosts calculators for your website
 
-Free, embeddable construction and renovation cost calculators with **live local prices** for every U.S. state, Canadian province and Australian state. Copy one block of HTML, paste it into your page, and your visitors get an itemized estimate and a PDF without leaving your site.
+28 free, embeddable construction and renovation cost calculators with **live local prices** for every U.S. state, Canadian province and Australian state. Copy one block of HTML, paste it into your page, and your visitors get an itemized estimate and a PDF without leaving your site.
 
 **[Open the embed code generator and live demo →](https://colchislab.github.io/squarecosts-calculators/)**
 
@@ -13,6 +13,10 @@ Free, embeddable construction and renovation cost calculators with **live local 
 - Prices update monthly from government wage data and price indexes; nothing to maintain on your side
 - No sign-up, no API key, no cookies on your site
 - Works in WordPress (Custom HTML block), Webflow, Wix, Squarespace and plain HTML
+
+## One code per calculator
+
+Pick a calculator below (or on the [demo page](https://colchislab.github.io/squarecosts-calculators/)), copy its code, paste it into your page. Today each code opens with U.S. national averages. **Coming soon:** visitors choose their own country (US, Canada, Australia) and state or province inside the calculator, with the same code. If you need a calculator fixed to one state right now, use the state-specific codes described below.
 
 ## How to embed
 
@@ -71,6 +75,16 @@ The line **“Cost data by SquareCosts”** with its link must stay visible next
 | Drywall Installation | [`drywall-installation-cost-calculator`](https://squarecosts.com/drywall-installation-cost-calculator/) | Hang, tape, finish and prime drywall for walls and ceilings. |
 | HVAC Replacement | [`hvac-replacement-cost-calculator`](https://squarecosts.com/hvac-replacement-cost-calculator/) | Furnace + AC, heat pump or ductless mini-split with ductwork. |
 | Electrical Rewiring & Panel | [`electrical-rewiring-cost-calculator`](https://squarecosts.com/electrical-rewiring-cost-calculator/) | Panel upgrade, full or partial rewire, outlets, lighting, EV charger. |
+
+### Home value & money tools
+
+| Tool | Page | What it does |
+|---|---|---|
+| Home Value Estimator | [home-value-estimator](https://squarecosts.com/home-value-estimator/) | Instant market value for any address, adjusted for size, age, condition and extras. *(embed code coming soon)* |
+| Renovation Cost & Value Calculator | [renovation-cost-and-value-calculator](https://squarecosts.com/renovation-cost-and-value-calculator/) | What the renovation costs, and what the home is worth afterwards. *(embed code coming soon)* |
+| Build Cost vs. Home Value Calculator | [build-cost-vs-value-calculator](https://squarecosts.com/build-cost-vs-value-calculator/) | Land + construction cost compared with the finished home’s market value. *(embed code coming soon)* |
+| Realtor Commission Calculator | [realtor-commission-calculator](https://squarecosts.com/realtor-commission-calculator/) | What agents charge in your state or province, at your price, plus transfer tax and what the seller keeps. *(embed code coming soon)* |
+| Property Tax Calculator | [property-tax-calculator](https://squarecosts.com/property-tax-calculator/) | Yearly and monthly property tax for any home value, with each state’s exemptions and rules. *(embed code coming soon)* |
 
 ## Open data
 
