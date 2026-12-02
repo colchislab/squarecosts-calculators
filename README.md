@@ -16,7 +16,9 @@
 
 ## One code per calculator
 
-Pick a calculator below (or on the [demo page](https://colchislab.github.io/squarecosts-calculators/)), copy its code, paste it into your page. Today each code opens with U.S. national averages. **Coming soon:** visitors choose their own country (US, Canada, Australia) and state or province inside the calculator, with the same code. If you need a calculator fixed to one state right now, use the state-specific codes described below.
+Pick a calculator on the [demo page](https://colchislab.github.io/squarecosts-calculators/), click **Get the code**, choose which countries your visitors should see (United States, Canada, Australia or all three) and copy. The code carries that choice as `data-countries="us|ca|au|all"`.
+
+**Coming soon:** visitors pick their own state or province inside the calculator, from the countries you chose, with the same code. Until then a U.S. (or all-countries) code opens with U.S. national averages, a Canadian code with Ontario and an Australian code with New South Wales. If you need a calculator fixed to one state, use the state-specific codes described below.
 
 ## How to embed
 
