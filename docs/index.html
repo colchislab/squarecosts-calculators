@@ -57,7 +57,7 @@ footer{padding:36px 0 50px;color:var(--muted);font-size:.92rem;border-top:1px so
 <div class="hero">
 <h1>28 free cost calculators for your website</h1>
 <p>Construction, renovation, roofing, outdoor projects, home value and property tax. Pick a calculator, copy its code and paste it into your page. Prices come live from SquareCosts and update every month, so there is nothing to maintain. No sign-up, no API key.</p>
-<div class="note"><b>One code per calculator.</b> When you get the code, choose which countries your visitors should see: the United States, Canada, Australia or all three. <b>Coming soon:</b> visitors pick their own state or province inside the calculator, from the countries you chose. Until then a U.S. code opens with national averages, a Canadian code with Ontario and an Australian code with New South Wales. Need one fixed state? See the <a href="https://github.com/colchislab/squarecosts-calculators/tree/main/embeds">state lists on GitHub</a>.</div>
+<div class="note"><b>One code per calculator.</b> When you get the code, choose which countries your visitors should see: the United States, Canada, Australia or all three. Your visitors then pick their own state or province inside the calculator, from the countries you chose. The calculator opens with the national average until they choose.</div>
 </div>
 
 <section id="calculators">
@@ -91,14 +91,14 @@ Calculators and cost data by <a href="https://squarecosts.com/">SquareCosts</a>,
 </div>
 <script>
 var H="https://squarecosts.com";
-var FIRST={us:["calculator","U.S."],ca:["ontario","Ontario"],au:["new-south-wales","New South Wales"],all:["calculator","U.S."]};
+// 1.8.22.8+: every code opens on its country's average; visitors pick their state/province inside the calculator.
 function alias(k,c){return (c==="ca"||c==="au")?k.replace(/-remodel$/,"-renovation"):k}
 function loadScript(){var s=document.createElement("script");s.src=H+"/embed.js";s.async=true;document.body.appendChild(s)}
 document.querySelectorAll(".item[data-calc]").forEach(function(li){
   var k=li.dataset.calc,name=li.dataset.name,more=li.querySelector(".more"),ta=li.querySelector("textarea"),pv=li.querySelector(".pv"),get=li.querySelector(".get"),show=li.querySelector(".show"),copy=li.querySelector(".copy");
-  function cur(){var c=li.querySelector("input:checked").value,f=FIRST[c],slug=f[0]==="calculator"?k+"-cost-calculator":alias(k,c)+"-cost-"+f[0];
+  function cur(){var c=li.querySelector("input:checked").value,slug=k+"-cost-calculator";
     var nm=(c==="ca"||c==="au")?name.replace(/\bRemodel\b/,"Renovation"):name;
-    return{c:c,slug:slug,url:H+"/"+slug+"/",label:nm+" Cost Calculator"}}
+    return{c:c,slug:slug,url:H+"/"+((c==="ca")?alias(k,c)+"-cost-ontario":(c==="au")?alias(k,c)+"-cost-new-south-wales":slug)+"/",label:nm+" Cost Calculator"}}
   function make(){var x=cur();ta.value='<div class="squarecosts-embed" data-calc="'+x.slug+'" data-countries="'+x.c+'">\n  '+x.label+' | Cost data by <a href="'+x.url+'">SquareCosts</a>\n</div>\n<script src="'+H+'/embed.js" async><\/script>';pv.innerHTML="";show.textContent="Show preview"}
   li.querySelectorAll("input").forEach(function(r){r.onchange=make});
   get.onclick=function(){var open=more.hidden;more.hidden=!open;get.setAttribute("aria-expanded",open);get.textContent=open?"Close":"Get the code";if(open)make()};
