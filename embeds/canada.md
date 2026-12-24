@@ -1,10 +1,10 @@
 # Canada: calculator embed codes
 
-Every calculator below works for every province. Pick the `data-calc` value from the table and use it in the standard code (see the [README](../README.md#how-to-embed)), or copy ready-made code from the [embed code generator](https://colchislab.github.io/squarecosts-calculators/).
+Pick the `data-calc` value from the tables and use it in the standard code (see the [README](../README.md#how-to-embed)), or copy ready-made code from the [embed code generator](https://colchislab.github.io/squarecosts-calculators/).
 
-The `data-calc` value is always `<calculator>-cost-<region>`. The link inside the box must point to the same page: `https://squarecosts.com/<data-calc>/`.
+## Construction calculators
 
-## Calculators
+Each one works for every province or territory. The `data-calc` value is `<calculator>-cost-<region>`, and the link inside the box points to the same page: `https://squarecosts.com/<data-calc>/`.
 
 | Calculator | `<calculator>` part |
 |---|---|
@@ -12,8 +12,8 @@ The `data-calc` value is always `<calculator>-cost-<region>`. The link inside th
 | Home Addition | `home-addition` |
 | Garage Construction | `garage-construction` |
 | Whole-Home Renovation | `interior-renovation` |
-| Bathroom Remodel | `bathroom-renovation` |
-| Kitchen Remodel | `kitchen-renovation` |
+| Bathroom Renovation | `bathroom-renovation` |
+| Kitchen Renovation | `kitchen-renovation` |
 | Basement Finishing | `basement-finishing` |
 | Roof Replacement | `roof-replacement` |
 | Siding Replacement | `siding-replacement` |
@@ -31,6 +31,26 @@ The `data-calc` value is always `<calculator>-cost-<region>`. The link inside th
 | Drywall Installation | `drywall-installation` |
 | HVAC Replacement | `hvac-replacement` |
 | Electrical Rewiring & Panel | `electrical-rewiring` |
+
+## Fees, home value, selling, tax and renting
+
+One code covers the whole country: the visitor picks the province or territory inside the calculator. Add `data-countries="ca"` to show Canada only.
+
+| Calculator | `data-calc` |
+|---|---|
+| Architect Fees Calculator | `architect-fees-calculator` |
+| Interior Designer Cost Calculator | `interior-designer-fees-calculator` |
+| Renovation Cost & Value Calculator | `renovation-cost-and-value-calculator` |
+| Build Cost vs. Home Value Calculator | `build-cost-vs-value-calculator` |
+| Realtor Commission Calculator | `realtor-commission-calculator` |
+| Rental Property Calculator | `rental-property-calculator` |
+| Rent vs. Buy Calculator | `rent-vs-buy-calculator` |
+
+Realtor commission also has a code for each province or territory: `realtor-commission-<region>`, for example `realtor-commission-nunavut`.
+
+Rental property and rent vs. buy: the visitor first fills in the fields we have no official figure for: the mortgage rate, buying costs, property tax and insurance.
+
+The home value estimator is not offered for Canada: Statistics Canada publishes a median sale price for five provinces and territories only, and not for Ontario, Quebec or Alberta. The property tax and modular home calculators use U.S. data.
 
 ## Provinces and territories
 

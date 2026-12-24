@@ -1,16 +1,17 @@
 # SquareCosts calculators for your website
 
-28 free, embeddable construction and renovation cost calculators with **live local prices** for every U.S. state, Canadian province and Australian state. Copy one block of HTML, paste it into your page, and your visitors get an itemized estimate and a PDF without leaving your site.
+**33 free calculators for your website**: construction and renovation costs, architect and designer fees, home value, realtor commission, property tax, rental property and rent vs. buy. They cover every U.S. state, Canadian province and Australian state (a few are for fewer countries, see the table). Copy one block of HTML, paste it into your page, and your visitors get their result without leaving your site.
 
 **[Open the embed code generator and live demo →](https://colchislab.github.io/squarecosts-calculators/)**
 
-[![40-second demo: paste the code and the calculator appears in your article](docs/media/squarecosts-embed-demo.gif)](https://colchislab.github.io/squarecosts-calculators/#video)
+[![40-second demo: paste the code and the calculator appears in your article](docs/media/squarecosts-embed-demo.gif)](https://colchislab.github.io/squarecosts-calculators/)
 
-*40-second walkthrough with sound: [watch the video](https://colchislab.github.io/squarecosts-calculators/#video) · [MP4](docs/media/squarecosts-embed-video.mp4)*
+*The same walkthrough with sound, recorded when there were 23 calculators: [MP4 video, 40 seconds](docs/media/squarecosts-embed-video.mp4)*
 
-- 23 calculators: new home, additions, kitchens, bathrooms, roofing, siding, decks, fences, HVAC and more
-- 72 regions in 3 countries, plus U.S. national averages
-- Prices update monthly from government wage data and price indexes; nothing to maintain on your side
+- 23 construction calculators: new home, additions, kitchens, bathrooms, roofing, siding, decks, fences, HVAC and more, with an itemized estimate and a free PDF
+- 10 calculators for fees, home value, selling, tax and renting
+- 72 states, provinces and territories in 3 countries
+- Figures come live from SquareCosts, so there is nothing to maintain on your side
 - No sign-up, no API key, no cookies on your site
 - Works in WordPress (Custom HTML block), Webflow, Wix, Squarespace and plain HTML
 
@@ -18,7 +19,7 @@
 
 Pick a calculator on the [demo page](https://colchislab.github.io/squarecosts-calculators/), click **Get the code**, choose which countries your visitors should see (United States, Canada, Australia or all three) and copy. The code carries that choice as `data-countries="us|ca|au|all"`.
 
-Your visitors pick their own state or province inside the calculator, from the countries you chose. It opens with the national average (U.S., Canada or Australia) until they choose. If you need a calculator fixed to one state, use the state-specific codes described below.
+Your visitors pick their own state or province inside the calculator, from the countries you chose. Construction calculators open with the national average (U.S., Canada or Australia) until they choose. If you want the calculator to open on one state or province, use the state codes described below; visitors can still switch to another one in the same country.
 
 ## How to embed
 
@@ -33,16 +34,19 @@ The calculator appears inside the box and resizes itself. To show several calcul
 
 ### Choosing a calculator
 
-`data-calc` is the address of the calculator page on squarecosts.com, and the link inside the box points to that same page:
+`data-calc` is the address of the calculator page on squarecosts.com, and the link inside the box points to that page (for a Canada-only or Australia-only construction code, to a page of that country):
 
 | You want | `data-calc` | Example |
 |---|---|---|
-| A state or province | `<calculator>-cost-<region>` | `roof-replacement-cost-florida` |
-| The U.S. national average | `<calculator>-cost-calculator` | `deck-building-cost-calculator` |
+| A construction calculator where visitors pick the place | `<calculator>-cost-calculator` | `deck-building-cost-calculator` |
+| A construction calculator for one state or province | `<calculator>-cost-<region>` | `roof-replacement-cost-florida` |
+| Fees, home value, selling, tax or renting | the name in the [second table](#fees-home-value-selling-tax-and-renting) | `architect-fees-calculator` |
+| Realtor commission for one state or province | `realtor-commission-<region>` | `realtor-commission-ontario` |
+| Property tax for one U.S. state | `property-tax-<state>` | `property-tax-texas` |
 
 In Canada and Australia the remodel calculators are called renovations: `kitchen-renovation-cost-ontario`, `bathroom-renovation-cost-victoria`.
 
-Full lists: [United States](embeds/united-states.md) · [Canada](embeds/canada.md) · [Australia](embeds/australia.md) · every ready-made snippet in [`calculators.json`](calculators.json) (1671 embeds).
+Full lists: [United States](embeds/united-states.md) · [Canada](embeds/canada.md) · [Australia](embeds/australia.md) · every ready-made snippet in [`calculators.json`](calculators.json) (1,804 codes).
 
 ## The one rule: keep the credit link visible
 
@@ -50,7 +54,12 @@ The line **“Cost data by SquareCosts”** with its link must stay visible next
 
 ## Calculators
 
-| Calculator | National (U.S.) page | What it covers |
+### Construction and renovation
+
+The basement calculator covers the United States and Canada; the others cover all three countries.
+
+<!-- construction -->
+| Calculator | `data-calc` | What it covers |
 |---|---|---|
 | New Home Construction | [`new-home-construction-cost-calculator`](https://squarecosts.com/new-home-construction-cost-calculator/) | Full build cost: foundation, framing, roof, MEP and finishes. |
 | Home Addition | [`home-addition-cost-calculator`](https://squarecosts.com/home-addition-cost-calculator/) | Bedroom, family room or bathroom addition with tie-in to the house. |
@@ -60,7 +69,7 @@ The line **“Cost data by SquareCosts”** with its link must stay visible next
 | Kitchen Remodel | [`kitchen-remodel-cost-calculator`](https://squarecosts.com/kitchen-remodel-cost-calculator/) | Cabinets, countertops, backsplash, appliances, flooring and lighting. |
 | Basement Finishing | [`basement-finishing-cost-calculator`](https://squarecosts.com/basement-finishing-cost-calculator/) | Framing, insulation, drywall, flooring, egress windows and a bathroom. |
 | Roof Replacement | [`roof-replacement-cost-calculator`](https://squarecosts.com/roof-replacement-cost-calculator/) | Tear-off, decking repair, underlayment, shingles / metal / tile. |
-| Siding Replacement | [`siding-replacement-cost-calculator`](https://squarecosts.com/siding-replacement-cost-calculator/) | Vinyl, fiber cement, wood or stucco siding including trim and wrap. |
+| Siding Replacement | [`siding-replacement-cost-calculator`](https://squarecosts.com/siding-replacement-cost-calculator/) | Vinyl, fiber cement, wood, stucco or brick veneer siding including trim and wrap. |
 | Window Replacement | [`window-replacement-cost-calculator`](https://squarecosts.com/window-replacement-cost-calculator/) | Vinyl, fiberglass, wood or aluminum windows and patio doors. |
 | Exterior Painting | [`exterior-painting-cost-calculator`](https://squarecosts.com/exterior-painting-cost-calculator/) | Pressure washing, scraping, priming and two coats on siding and trim. |
 | Swimming Pool | [`swimming-pool-cost-calculator`](https://squarecosts.com/swimming-pool-cost-calculator/) | Concrete, vinyl or fiberglass in-ground pool with equipment and deck. |
@@ -74,17 +83,29 @@ The line **“Cost data by SquareCosts”** with its link must stay visible next
 | Interior Painting | [`interior-painting-cost-calculator`](https://squarecosts.com/interior-painting-cost-calculator/) | Walls, ceilings, trim and doors: prep, primer and paint. |
 | Drywall Installation | [`drywall-installation-cost-calculator`](https://squarecosts.com/drywall-installation-cost-calculator/) | Hang, tape, finish and prime drywall for walls and ceilings. |
 | HVAC Replacement | [`hvac-replacement-cost-calculator`](https://squarecosts.com/hvac-replacement-cost-calculator/) | Furnace + AC, heat pump or ductless mini-split with ductwork. |
-| Electrical Rewiring & Panel | [`electrical-rewiring-cost-calculator`](https://squarecosts.com/electrical-rewiring-cost-calculator/) | Panel upgrade, full or partial rewire, outlets, lighting, EV charger. |
+| Electrical Rewiring & Panel | [`electrical-rewiring-cost-calculator`](https://squarecosts.com/electrical-rewiring-cost-calculator/) | Panel upgrade, full or partial rewire, outlets, switches and light boxes, EV charger. |
+<!-- /construction -->
 
-### Home value & money tools
+### Fees, home value, selling, tax and renting
 
-| Tool | Page | What it does |
-|---|---|---|
-| Home Value Estimator | [home-value-estimator](https://squarecosts.com/home-value-estimator/) | Instant market value for any address, adjusted for size, age, condition and extras. *(embed code coming soon)* |
-| Renovation Cost & Value Calculator | [renovation-cost-and-value-calculator](https://squarecosts.com/renovation-cost-and-value-calculator/) | What the renovation costs, and what the home is worth afterwards. *(embed code coming soon)* |
-| Build Cost vs. Home Value Calculator | [build-cost-vs-value-calculator](https://squarecosts.com/build-cost-vs-value-calculator/) | Land + construction cost compared with the finished home’s market value. *(embed code coming soon)* |
-| Realtor Commission Calculator | [realtor-commission-calculator](https://squarecosts.com/realtor-commission-calculator/) | What agents charge in your state or province, at your price, plus transfer tax and what the seller keeps. *(embed code coming soon)* |
-| Property Tax Calculator | [property-tax-calculator](https://squarecosts.com/property-tax-calculator/) | Yearly and monthly property tax for any home value, with each state’s exemptions and rules. *(embed code coming soon)* |
+<!-- tools -->
+| Calculator | `data-calc` | Countries | What it does |
+|---|---|---|---|
+| Architect Fees Calculator | [`architect-fees-calculator`](https://squarecosts.com/architect-fees-calculator/) | US, Canada, Australia | What an architect charges for your project, by state and big city, with permit costs. |
+| Interior Designer Cost Calculator | [`interior-designer-fees-calculator`](https://squarecosts.com/interior-designer-fees-calculator/) | US, Canada, Australia | Hourly, per-square-foot and percentage fees for your rooms, with furniture markup. |
+| Modular vs. Site-Built Home Cost Calculator | [`modular-home-calculator`](https://squarecosts.com/modular-home-calculator/) | US | Compare a modular, panelized, manufactured and site-built home for your state, from Census data. |
+| Home Value Estimator | [`home-value-estimator`](https://squarecosts.com/home-value-estimator/) | US, Australia | A market value estimate from area data, adjusted for size, age, condition and extras. |
+| Renovation Cost & Value Calculator | [`renovation-cost-and-value-calculator`](https://squarecosts.com/renovation-cost-and-value-calculator/) | US, Canada, Australia | What the renovation costs, next to the home’s estimated value before and after. |
+| Build Cost vs. Home Value Calculator | [`build-cost-vs-value-calculator`](https://squarecosts.com/build-cost-vs-value-calculator/) | US, Canada, Australia | Your land price plus construction cost, compared with our value estimate for a similar home. |
+| Realtor Commission Calculator | [`realtor-commission-calculator`](https://squarecosts.com/realtor-commission-calculator/) | US, Canada, Australia | What agents charge in your state or province, at your price, plus transfer tax and what the seller keeps. |
+| Property Tax Calculator | [`property-tax-calculator`](https://squarecosts.com/property-tax-calculator/) | US | Yearly and monthly property tax for any home value, with each state’s exemptions and rules. |
+| Rental Property Calculator | [`rental-property-calculator`](https://squarecosts.com/rental-property-calculator/) | US, Canada, Australia | Cash flow, cap rate and return on a rental home, pre-filled with local rents and prices (by ZIP code in the U.S.). |
+| Rent vs. Buy Calculator | [`rent-vs-buy-calculator`](https://squarecosts.com/rent-vs-buy-calculator/) | US, Canada, Australia | Compare renting and buying where you live, with local rents and prices (by ZIP code in the U.S.). |
+<!-- /tools -->
+
+- **Realtor commission in Canada and Australia** starts by asking for the province or state, because we have no national average there.
+- **Rental property and rent vs. buy in Canada and Australia:** the visitor first fills in the fields we have no official figure for: the mortgage rate, buying costs, property tax (council rates in Australia), insurance and, for an Australian rental, the vacancy rate. In the United States these fields are pre-filled.
+- **Renovation cost & value and build cost vs. value in Canada:** a home value appears for the provinces and territories where Statistics Canada publishes a median sale price (British Columbia, Manitoba, New Brunswick, Nova Scotia and Yukon). Elsewhere they show the cost only; in the renovation calculator the visitor can type the home's value.
 
 ## Open data
 
@@ -92,7 +113,7 @@ The line **“Cost data by SquareCosts”** with its link must stay visible next
 
 ## Privacy and security
 
-The calculator runs in a sandboxed iframe served from squarecosts.com. It only reads public price data, has no forms that post to your site, and sets no cookies on your domain. To keep the service fair, squarecosts.com records which domains embed a calculator and checks that the credit link is present.
+The calculator runs in a sandboxed iframe served from squarecosts.com. It reads public price data, has no forms that post to your site, and sets no cookies on your domain. In the home value, renovation value and build vs. value calculators, the address a visitor types is looked up with Photon, a search service based on OpenStreetMap, and the map comes from OpenStreetMap. To keep the service fair, squarecosts.com records which domains embed a calculator and checks that the credit link is present.
 
 ## About
 

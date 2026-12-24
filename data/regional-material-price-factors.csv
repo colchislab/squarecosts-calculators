@@ -10,7 +10,7 @@ US,Delaware,DE,1.02,0,materials,https://squarecosts.com/kitchen-remodel-cost-del
 US,District of Columbia,DC,1.08,6,materials,https://squarecosts.com/kitchen-remodel-cost-district-of-columbia/
 US,Florida,FL,0.99,6,materials,https://squarecosts.com/kitchen-remodel-cost-florida/
 US,Georgia,GA,0.97,4,materials,https://squarecosts.com/kitchen-remodel-cost-georgia/
-US,Hawaii,HI,1.35,4,materials,https://squarecosts.com/kitchen-remodel-cost-hawaii/
+US,Hawaii,HI,1.35,4.5,total,https://squarecosts.com/kitchen-remodel-cost-hawaii/
 US,Idaho,ID,1.00,6,materials,https://squarecosts.com/kitchen-remodel-cost-idaho/
 US,Illinois,IL,1.04,6.25,materials,https://squarecosts.com/kitchen-remodel-cost-illinois/
 US,Indiana,IN,0.98,7,materials,https://squarecosts.com/kitchen-remodel-cost-indiana/
@@ -30,7 +30,7 @@ US,Nebraska,NE,0.98,5.5,materials,https://squarecosts.com/kitchen-remodel-cost-n
 US,Nevada,NV,1.03,6.85,materials,https://squarecosts.com/kitchen-remodel-cost-nevada/
 US,New Hampshire,NH,1.03,0,materials,https://squarecosts.com/kitchen-remodel-cost-new-hampshire/
 US,New Jersey,NJ,1.07,6.625,materials,https://squarecosts.com/kitchen-remodel-cost-new-jersey/
-US,New Mexico,NM,0.99,4.875,materials,https://squarecosts.com/kitchen-remodel-cost-new-mexico/
+US,New Mexico,NM,0.99,4.875,total,https://squarecosts.com/kitchen-remodel-cost-new-mexico/
 US,New York,NY,1.10,4,materials,https://squarecosts.com/kitchen-remodel-cost-new-york/
 US,North Carolina,NC,0.97,4.75,materials,https://squarecosts.com/kitchen-remodel-cost-north-carolina/
 US,North Dakota,ND,1.01,5,materials,https://squarecosts.com/kitchen-remodel-cost-north-dakota/
@@ -40,19 +40,19 @@ US,Oregon,OR,1.04,0,materials,https://squarecosts.com/kitchen-remodel-cost-orego
 US,Pennsylvania,PA,1.02,6,materials,https://squarecosts.com/kitchen-remodel-cost-pennsylvania/
 US,Rhode Island,RI,1.05,7,materials,https://squarecosts.com/kitchen-remodel-cost-rhode-island/
 US,South Carolina,SC,0.97,6,materials,https://squarecosts.com/kitchen-remodel-cost-south-carolina/
-US,South Dakota,SD,0.99,4.2,materials,https://squarecosts.com/kitchen-remodel-cost-south-dakota/
+US,South Dakota,SD,0.99,4.2,materials (plus 2% contractor's excise tax on the total),https://squarecosts.com/kitchen-remodel-cost-south-dakota/
 US,Tennessee,TN,0.97,7,materials,https://squarecosts.com/kitchen-remodel-cost-tennessee/
 US,Texas,TX,0.97,6.25,materials,https://squarecosts.com/kitchen-remodel-cost-texas/
 US,Utah,UT,1.00,4.85,materials,https://squarecosts.com/kitchen-remodel-cost-utah/
 US,Vermont,VT,1.04,6,materials,https://squarecosts.com/kitchen-remodel-cost-vermont/
 US,Virginia,VA,1.00,5.3,materials,https://squarecosts.com/kitchen-remodel-cost-virginia/
-US,Washington,WA,1.07,6.5,materials,https://squarecosts.com/kitchen-remodel-cost-washington/
+US,Washington,WA,1.07,6.5,total,https://squarecosts.com/kitchen-remodel-cost-washington/
 US,West Virginia,WV,0.99,6,materials,https://squarecosts.com/kitchen-remodel-cost-west-virginia/
 US,Wisconsin,WI,1.00,5,materials,https://squarecosts.com/kitchen-remodel-cost-wisconsin/
 US,Wyoming,WY,1.02,4,materials,https://squarecosts.com/kitchen-remodel-cost-wyoming/
 CA,Alberta,AB,1.03,5,total,https://squarecosts.com/kitchen-renovation-cost-alberta/
-CA,British Columbia,BC,1.08,12,total,https://squarecosts.com/kitchen-renovation-cost-british-columbia/
-CA,Manitoba,MB,1.03,12,total,https://squarecosts.com/kitchen-renovation-cost-manitoba/
+CA,British Columbia,BC,1.08,12,"GST on the total, 7% provincial tax on materials",https://squarecosts.com/kitchen-renovation-cost-british-columbia/
+CA,Manitoba,MB,1.03,12,"GST on the total, 7% provincial tax on materials",https://squarecosts.com/kitchen-renovation-cost-manitoba/
 CA,New Brunswick,NB,1.04,15,total,https://squarecosts.com/kitchen-renovation-cost-new-brunswick/
 CA,Newfoundland and Labrador,NL,1.08,15,total,https://squarecosts.com/kitchen-renovation-cost-newfoundland-and-labrador/
 CA,Nova Scotia,NS,1.05,14,total,https://squarecosts.com/kitchen-renovation-cost-nova-scotia/
