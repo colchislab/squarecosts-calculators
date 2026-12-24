@@ -1,10 +1,10 @@
 # United States: calculator embed codes
 
-Every calculator below works for every state. Pick the `data-calc` value from the table and use it in the standard code (see the [README](../README.md#how-to-embed)), or copy ready-made code from the [embed code generator](https://colchislab.github.io/squarecosts-calculators/).
+Pick the `data-calc` value from the tables and use it in the standard code (see the [README](../README.md#how-to-embed)), or copy ready-made code from the [embed code generator](https://colchislab.github.io/squarecosts-calculators/).
 
-The `data-calc` value is always `<calculator>-cost-<region>`. The link inside the box must point to the same page: `https://squarecosts.com/<data-calc>/`.
+## Construction calculators
 
-## Calculators
+Each one works for every state. The `data-calc` value is `<calculator>-cost-<region>`, and the link inside the box points to the same page: `https://squarecosts.com/<data-calc>/`.
 
 | Calculator | `<calculator>` part |
 |---|---|
@@ -31,6 +31,25 @@ The `data-calc` value is always `<calculator>-cost-<region>`. The link inside th
 | Drywall Installation | `drywall-installation` |
 | HVAC Replacement | `hvac-replacement` |
 | Electrical Rewiring & Panel | `electrical-rewiring` |
+
+## Fees, home value, selling, tax and renting
+
+One code covers the whole country: the visitor picks the state inside the calculator. Add `data-countries="us"` to show the United States only.
+
+| Calculator | `data-calc` |
+|---|---|
+| Architect Fees Calculator | `architect-fees-calculator` |
+| Interior Designer Cost Calculator | `interior-designer-fees-calculator` |
+| Modular vs. Site-Built Home Cost Calculator | `modular-home-calculator` |
+| Home Value Estimator | `home-value-estimator` |
+| Renovation Cost & Value Calculator | `renovation-cost-and-value-calculator` |
+| Build Cost vs. Home Value Calculator | `build-cost-vs-value-calculator` |
+| Realtor Commission Calculator | `realtor-commission-calculator` |
+| Property Tax Calculator | `property-tax-calculator` |
+| Rental Property Calculator | `rental-property-calculator` |
+| Rent vs. Buy Calculator | `rent-vs-buy-calculator` |
+
+Realtor commission and property tax also have a code for each state: `realtor-commission-<region>` and `property-tax-<region>`, for example `property-tax-wyoming`.
 
 ## States
 

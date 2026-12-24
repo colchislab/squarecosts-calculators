@@ -1,10 +1,10 @@
 # Australia: calculator embed codes
 
-Every calculator below works for every state. Pick the `data-calc` value from the table and use it in the standard code (see the [README](../README.md#how-to-embed)), or copy ready-made code from the [embed code generator](https://colchislab.github.io/squarecosts-calculators/).
+Pick the `data-calc` value from the tables and use it in the standard code (see the [README](../README.md#how-to-embed)), or copy ready-made code from the [embed code generator](https://colchislab.github.io/squarecosts-calculators/).
 
-The `data-calc` value is always `<calculator>-cost-<region>`. The link inside the box must point to the same page: `https://squarecosts.com/<data-calc>/`.
+## Construction calculators
 
-## Calculators
+Each one works for every state or territory. The `data-calc` value is `<calculator>-cost-<region>`, and the link inside the box points to the same page: `https://squarecosts.com/<data-calc>/`.
 
 | Calculator | `<calculator>` part |
 |---|---|
@@ -12,8 +12,8 @@ The `data-calc` value is always `<calculator>-cost-<region>`. The link inside th
 | Home Addition | `home-addition` |
 | Garage Construction | `garage-construction` |
 | Whole-Home Renovation | `interior-renovation` |
-| Bathroom Remodel | `bathroom-renovation` |
-| Kitchen Remodel | `kitchen-renovation` |
+| Bathroom Renovation | `bathroom-renovation` |
+| Kitchen Renovation | `kitchen-renovation` |
 | Roof Replacement | `roof-replacement` |
 | Siding Replacement | `siding-replacement` |
 | Window Replacement | `window-replacement` |
@@ -30,6 +30,27 @@ The `data-calc` value is always `<calculator>-cost-<region>`. The link inside th
 | Drywall Installation | `drywall-installation` |
 | HVAC Replacement | `hvac-replacement` |
 | Electrical Rewiring & Panel | `electrical-rewiring` |
+
+## Fees, home value, selling, tax and renting
+
+One code covers the whole country: the visitor picks the state or territory inside the calculator. Add `data-countries="au"` to show Australia only.
+
+| Calculator | `data-calc` |
+|---|---|
+| Architect Fees Calculator | `architect-fees-calculator` |
+| Interior Designer Cost Calculator | `interior-designer-fees-calculator` |
+| Home Value Estimator | `home-value-estimator` |
+| Renovation Cost & Value Calculator | `renovation-cost-and-value-calculator` |
+| Build Cost vs. Home Value Calculator | `build-cost-vs-value-calculator` |
+| Real Estate Agent Commission Calculator | `realtor-commission-calculator` |
+| Rental Property Calculator | `rental-property-calculator` |
+| Rent vs. Buy Calculator | `rent-vs-buy-calculator` |
+
+Agent commission also has a code for each state or territory: `realtor-commission-<region>`, for example `realtor-commission-australian-capital-territory`.
+
+Rental property and rent vs. buy: the visitor first fills in the fields we have no official figure for: the mortgage rate, buying costs, council rates, insurance and, for a rental, the vacancy rate.
+
+The property tax and modular home calculators use U.S. data and are not offered for Australia.
 
 ## States and territories
 
